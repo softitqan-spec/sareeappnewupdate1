@@ -1,0 +1,46 @@
+2026-07-20T00:14:33.965386878Z ==> Downloading cache...
+2026-07-20T00:14:33.999102284Z ==> It looks like we don't have access to your repo, but we'll try to clone it anyway.
+2026-07-20T00:14:33.999128385Z ==> Cloning from https://github.com/adadsdaf/sareeone
+2026-07-20T00:14:34.510112577Z ==> Checking out commit 9cc213da1d1adb4db5544e1fe7531f96ef8328ec in branch main
+2026-07-20T00:14:41.194148193Z ==> Downloaded 211MB in 4s. Extraction took 4s.
+2026-07-20T00:14:46.243266267Z ==> Using Node.js version 22.22.0 (default)
+2026-07-20T00:14:46.243281787Z ==> Docs on specifying a Node.js version: https://render.com/docs/node-version
+2026-07-20T00:14:46.243446981Z ==> Installing Node.js version 22.22.0...
+2026-07-20T00:14:47.498584226Z ==> Running build command 'npm install; npm run build'...
+2026-07-20T00:15:58.912773674Z npm error code ENOTFOUND
+2026-07-20T00:15:58.912802355Z npm error syscall getaddrinfo
+2026-07-20T00:15:58.912822025Z npm error errno ENOTFOUND
+2026-07-20T00:15:58.912869977Z npm error network request to http://package-firewall.replit.local/npm/shell-quote/-/shell-quote-1.10.0.tgz failed, reason: getaddrinfo ENOTFOUND package-firewall.replit.local
+2026-07-20T00:15:58.91299196Z npm error network This is a problem related to network connectivity.
+2026-07-20T00:15:58.91299948Z npm error network In most cases you are behind a proxy or have bad network settings.
+2026-07-20T00:15:58.91300422Z npm error network
+2026-07-20T00:15:58.9130081Z npm error network If you are behind a proxy, please make sure that the
+2026-07-20T00:15:58.91301239Z npm error network 'proxy' config is set properly.  See: 'npm help config'
+2026-07-20T00:15:58.913986905Z npm error A complete log of this run can be found in: /opt/render/.cache/_logs/2026-07-20T00_14_47_562Z-debug-0.log
+2026-07-20T00:15:59.10122217Z 
+2026-07-20T00:15:59.10124435Z > rest-express@1.0.0 build
+2026-07-20T00:15:59.10125124Z > vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outfile=dist/index.js
+2026-07-20T00:15:59.10125591Z 
+2026-07-20T00:15:59.282234796Z vite v5.4.21 building for production...
+2026-07-20T00:15:59.334607286Z transforming...
+2026-07-20T00:16:00.637451559Z 
+2026-07-20T00:16:00.637494441Z warn - The class `duration-[10s]` is ambiguous and matches multiple utilities.
+2026-07-20T00:16:00.637500061Z warn - If this is content and not a class, replace it with `duration-&lsqb;10s&rsqb;` to silence this warning.
+2026-07-20T00:16:01.717724221Z ✓ 90 modules transformed.
+2026-07-20T00:16:01.723123098Z x Build failed in 2.42s
+2026-07-20T00:16:01.723395985Z error during build:
+2026-07-20T00:16:01.723408516Z [vite]: Rollup failed to resolve import "jspdf" from "/opt/render/project/src/client/src/pages/admin/RestaurantStatementPage.tsx".
+2026-07-20T00:16:01.723414746Z This is most likely unintended because it can break your application at runtime.
+2026-07-20T00:16:01.723419556Z If you do want to externalize this module explicitly add it to
+2026-07-20T00:16:01.723424366Z `build.rollupOptions.external`
+2026-07-20T00:16:01.723429026Z     at viteWarn (file:///opt/render/project/src/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65855:17)
+2026-07-20T00:16:01.723432906Z     at onwarn (file:///opt/render/project/src/node_modules/@vitejs/plugin-react/dist/index.js:90:7)
+2026-07-20T00:16:01.723437766Z     at onRollupWarning (file:///opt/render/project/src/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65885:5)
+2026-07-20T00:16:01.723459687Z     at onwarn (file:///opt/render/project/src/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:65550:7)
+2026-07-20T00:16:01.723463867Z     at file:///opt/render/project/src/node_modules/rollup/dist/es/shared/node-entry.js:20995:13
+2026-07-20T00:16:01.723466747Z     at Object.logger [as onLog] (file:///opt/render/project/src/node_modules/rollup/dist/es/shared/node-entry.js:22968:9)
+2026-07-20T00:16:01.723469437Z     at ModuleLoader.handleInvalidResolvedId (file:///opt/render/project/src/node_modules/rollup/dist/es/shared/node-entry.js:21712:26)
+2026-07-20T00:16:01.723472257Z     at ModuleLoader.resolveDynamicImport (file:///opt/render/project/src/node_modules/rollup/dist/es/shared/node-entry.js:21770:58)
+2026-07-20T00:16:01.723475437Z     at async file:///opt/render/project/src/node_modules/rollup/dist/es/shared/node-entry.js:21654:32
+2026-07-20T00:16:01.793883045Z ==> Build failed 😞
+2026-07-20T00:16:01.793896916Z ==> Common ways to troubleshoot your deploy: https://render.com/docs/troubleshooting-deploys
